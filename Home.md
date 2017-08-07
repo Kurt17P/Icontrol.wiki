@@ -29,7 +29,7 @@ KPP dedicates this work in devotion to Bhagavan Sri Sathya Sai Baba.
 
 Project website: [https://github.com/Kurt17P/Icontrol](https://github.com/Kurt17P/Icontrol)
 
-Manual & javadoc: can be built from the source
+Manual & javadoc: see javadoc in the release (zip) or repository
 
 Tutorial Videos:
 http://java.net/projects/icontrol/downloads/directory/Tutorial_Videos
