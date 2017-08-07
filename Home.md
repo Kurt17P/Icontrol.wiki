@@ -1,7 +1,8 @@
 # Instrument Control (iC) with JAVA
 ## Initial remark
-This project has been retired. 
-It was first hosted on kenai.com and later on java.net, but both sites closed. To my knowledge iC is used in a few research labs and by a few hobyists. It runs very reliable, but because it uses the Swing-Application framework (which has also been retired), an old version of Netbeans IDE is required to make changes to the GUI part of the program. With the current version of Netbeans (8.2) it can only be compiled without any changes to the GUI part.
+This project has been retired, and I don't forsee to develop it further.
+
+The project was first hosted on kenai.com and later on java.net, but both sites closed. To my knowledge iC is used in a few research labs and by a few hobyists. It runs very reliable, but because it uses the Swing-Application framework (which has also been retired), an old version of Netbeans IDE is required to make changes to the GUI part of the program. With the current version of Netbeans (8.2) it can only be compiled without any changes to the GUI part.
 
 ## Instrument Control (iC) – An Open-Source Software to Automate Test Equipment
 
@@ -31,8 +32,7 @@ Project website: [https://github.com/Kurt17P/Icontrol](https://github.com/Kurt17
 
 Manual & javadoc: see javadoc in the release (zip) or repository
 
-Tutorial Videos:
-http://java.net/projects/icontrol/downloads/directory/Tutorial_Videos
+Tutorial Videos: see page [[Tutorial Videos]]
 
 Publication: [http://dx.doi.org/10.6028/jres.117.010](http://dx.doi.org/10.6028/jres.117.010)
 
